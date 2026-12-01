@@ -1,0 +1,22 @@
+==========================================
+       SYSTEM INFORMATION REPORT
+==========================================
+Name: Priyanshi
+Roll Number: 2601010227
+Date: Tue Dec  1 16:29:24 UTC 2026
+------------------------------------------
+CPU Model: AMD Ryzen 3 3250U with Radeon Graphics
+CPU Cores: 2
+
+Memory Information:
+Total Memory: 2.8Gi
+Used Memory: 409Mi
+
+Top 3 Processes by CPU Usage:
+    PID COMMAND         %CPU
+   1085 bash            11.1
+      1 systemd          0.3
+    112 systemd-udevd    0.1
+------------------------------------------
+Report generated successfully.
+==========================================
