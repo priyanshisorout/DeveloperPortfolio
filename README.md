@@ -1,0 +1,63 @@
+
+# Developer Ecosystem Portfolio
+
+**Name:** Priyanshi  
+**University:** K.R. Mangalam University  
+**Degree:** B.Tech Computer Science and Engineering  
+**Graduation Year:** 2030  
+**Specialisation Interest:** Full-Stack Development
+
+## About This Project
+
+Welcome to my Beginner Developer Ecosystem Portfolio!
+
+This repository showcases the technical skills, practical exercises, tools and professional development activities I have learned throughout my semester.
+
+## Portfolio Sections
+
+### 1. Linux Commands & System Documentation
+System specifications, Linux command outputs and binary number conversions.
+
+[Explore Linux](./Linux/)
+
+### 2. Shell Scripting & Automation
+Bash scripts for system information reporting and automated folder backups.
+
+[Explore ShellScripts](./ShellScripts/)
+
+### 3. GitHub & API Interaction
+GitHub profile API, JSONPlaceholder API responses and API documentation.
+
+[Explore API](./API/)
+
+### 4. Developer Portfolio & Career Roadmap
+Technical resume, learning roadmap, professional profiles and portfolio website.
+
+[Explore Portfolio](./Portfolio/)
+
+## Screenshots
+
+Supporting screenshots of project execution and professional profiles are stored in the Screenshots folder.
+
+[View Screenshots](./Screenshots/)
+
+## Technologies & Tools
+
+- Linux (Ubuntu WSL2)
+- Bash Scripting
+- Git and GitHub
+- Python
+- REST APIs
+- JSON
+- curl
+- jq
+- Markdown
+
+## Connect With Me
+
+- GitHub: https://github.com/priyanshisorout
+- LinkedIn: www.linkedin.com/in/priyanshi-sorout-11b793430
+
+---
+
+*Created by Priyanshi | B.Tech CSE | Batch 2030*
