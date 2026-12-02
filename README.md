@@ -36,27 +36,16 @@ Technical resume, learning roadmap, professional profiles and portfolio website.
 [Explore Portfolio](./Portfolio/)
 
 
-## Live Portfolio Projects
-
-### 1. Personal Portfolio – Basic CSS
-A personal portfolio website built using HTML and basic CSS.
-
-[Visit Basic CSS Portfolio](https://silver-scone-873ae2.netlify.app/)
-
-### 2. Personal Portfolio – Advanced CSS
-An enhanced portfolio website built using HTML and advanced CSS techniques.
-
-[Visit Advanced CSS Portfolio](https://deluxe-sherbet-23fb26.netlify.app/)
-
 ## Screenshots
 
-### Personal Portfolio Website
+Supporting screenshots of project execution and professional profiles.
 
-![Portfolio About](./Screenshots/portfolio_about.png)
+[View Project Screenshots](./Screenshots/)
 
-![Portfolio Skills](./Screenshots/portfolio_skills.png)
+## Live Portfolio Projects
 
-![Portfolio Contact](./Screenshots/portfolio_contact_me.png)
+- [Basic CSS Portfolio](https://silver-scone-873ae2.netlify.app/)
+- [Advanced CSS Portfolio](https://deluxe-sherbet-23fb26.netlify.app/)
 
 ### UI/UX Design Projects
 
