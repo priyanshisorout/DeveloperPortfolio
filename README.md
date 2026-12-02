@@ -47,18 +47,6 @@ Supporting screenshots of project execution and professional profiles.
 - [Basic CSS Portfolio](https://silver-scone-873ae2.netlify.app/)
 - [Advanced CSS Portfolio](https://deluxe-sherbet-23fb26.netlify.app/)
 
-### UI/UX Design Projects
-
-**Bus Buddy – College Student App**
-
-![Bus Buddy](./Screenshots/bus_buddy_figma_UI.png)
-
-**Email Interface – Figma Design**
-
-![Email Interface](./Screenshots/figma_email_Interface.png)
-
-[View All Screenshots](./Screenshots/)
-
 
 ## Technologies & Tools
 
